@@ -1,0 +1,7 @@
+{
+  "name": "Learnty - Neuro-Accelerated Learning",
+  "description": "A gamified cognitive architecture utilizing the Limitless framework and Neuroscience principles to upgrade biological hardware.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
